@@ -1,0 +1,4 @@
+Launch dev server:
+  'mvn spring-boot:run'
+Run tests:
+  'mvnw test'
